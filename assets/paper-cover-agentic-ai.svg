@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" role="img" aria-labelledby="title desc">
+  <title id="title">Agentic AI paper cover</title>
+  <desc id="desc">Academic paper cover for Older Adults Interpretation of Agentic AI Behaviour During Interaction.</desc>
+  <defs>
+    <linearGradient id="paperGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9f7f3"/>
+      <stop offset="100%" stop-color="#efeae1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="300" height="180" rx="12" fill="url(#paperGlow)"/>
+  <rect x="18" y="18" width="264" height="144" rx="10" fill="#fbfaf7" stroke="#d9d3ca"/>
+
+  <text x="34" y="42" font-size="9" font-family="Arial, sans-serif" letter-spacing="2" fill="#547c68" font-weight="700">HCI • AI • OLDER ADULTS</text>
+  <rect x="34" y="50" width="64" height="3" fill="#547c68"/>
+
+  <text x="34" y="80" font-size="24" font-family="Georgia, serif" font-weight="700" fill="#1b1f22">Agentic AI</text>
+  <text x="34" y="100" font-size="24" font-family="Georgia, serif" font-weight="700" fill="#1b1f22">Behaviour</text>
+
+  <text x="34" y="124" font-size="9.5" font-family="Arial, sans-serif" fill="#3b4a52">Interpretation in older adult interaction</text>
+  <line x1="34" y1="136" x2="170" y2="136" stroke="#d8d1c6" stroke-width="2"/>
+
+  <g transform="translate(212 62)">
+    <circle cx="34" cy="22" r="24" fill="#e7efe8" stroke="#547c68" stroke-width="2"/>
+    <circle cx="25" cy="20" r="2.5" fill="#547c68"/>
+    <circle cx="35" cy="20" r="2.5" fill="#547c68"/>
+    <path d="M21 29c4 5 13 5 18 0" fill="none" stroke="#547c68" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M10 20c8-13 25-13 33 0" fill="none" stroke="#547c68" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  </g>
+</svg>

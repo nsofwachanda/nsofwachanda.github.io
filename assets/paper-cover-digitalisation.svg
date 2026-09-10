@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 180" role="img" aria-labelledby="title desc">
+  <title id="title">Digitalisation paper cover</title>
+  <desc id="desc">Academic paper cover for Modelling the Dynamic Effects of Digitalisation on the Well-being of Older Adults in Sweden: A System Dynamics Perspective.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f5f6f1"/>
+      <stop offset="100%" stop-color="#eae9e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="180" rx="12" fill="url(#bg)"/>
+  <rect x="18" y="18" width="264" height="144" rx="10" fill="#fbfaf7" stroke="#d9d4ca"/>
+  <text x="34" y="40" font-size="8.5" font-family="Arial, sans-serif" letter-spacing="2" fill="#4d7063" font-weight="700">SYSTEMS • DIGITALISATION • WELL-BEING</text>
+  <rect x="34" y="47" width="66" height="3" fill="#4d7063"/>
+  <text x="34" y="82" font-size="19" font-family="Georgia, serif" font-weight="700" fill="#1d2429">Digitalisation</text>
+  <text x="34" y="104" font-size="19" font-family="Georgia, serif" font-weight="700" fill="#1d2429">Effects</text>
+  <text x="34" y="124" font-size="9.8" font-family="Arial, sans-serif" fill="#465864">Older adults in Sweden</text>
+  <line x1="34" y1="136" x2="174" y2="136" stroke="#d7d0c7" stroke-width="2"/>
+  <g transform="translate(208 60)">
+    <path d="M12 42C30 25 44 20 58 22" fill="none" stroke="#4d7063" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="12" cy="42" r="7" fill="#eaf1ec" stroke="#4d7063" stroke-width="2"/>
+    <circle cx="33" cy="28" r="7" fill="#eaf1ec" stroke="#4d7063" stroke-width="2"/>
+    <circle cx="58" cy="22" r="7" fill="#eaf1ec" stroke="#4d7063" stroke-width="2"/>
+  </g>
+</svg>
